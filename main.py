@@ -4,8 +4,9 @@
 import os
 
 ENTRY = (
-    "My Wi-Fi survived every practice test, then dropped on the final "
-    "submit of the real exam and got me flagged as the one cheater who wasn't."
+    "My Wi-Fi streamed my wedding flawlessly for 40 minutes until 'I do,' "
+    "then froze \u2014 200 guests watched a loading spinner marry my wife "
+    "instead of me."
 )
 
 
